@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "strict": true,
+    "skipLibCheck": true,
+    "outDir": "test/.build",
+    "rootDir": "src"
+  },
+  "include": [
+    "src/model.ts",
+    "src/text.ts",
+    "src/engine.ts",
+    "src/kappa.ts",
+    "src/fixtures.ts",
+    "src/report.ts",
+    "src/demo.ts",
+    "src/checks/*.ts"
+  ]
+}

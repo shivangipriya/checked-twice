@@ -1,0 +1,20 @@
+{
+  "name": "checked-twice",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "An open audit kit for the AI tools a small organisation depends on. It audits its own reliability.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "tsc -p tsconfig.test.json && node --test test/*.test.mjs",
+    "test:e2e": "node scripts/e2e.mjs"
+  },
+  "devDependencies": {
+    "chrome-remote-interface": "^0.34.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  },
+  "license": "MIT"
+}
